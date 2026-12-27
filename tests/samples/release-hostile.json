@@ -1,0 +1,34 @@
+{
+  "tag_name": "v1.0<img src=x onerror=window.pwned=1>",
+  "published_at": "not a date",
+  "body": "<img src=x onerror=window.pwned=1>\n- <script>window.pwned=1</script>\n[click](javascript:window.pwned=1)",
+  "assets": [
+    {
+      "name": "evil.apk",
+      "size": 5,
+      "browser_download_url": "https://evil.example/sample-owner/sample-repo/releases/download/v1/evil.apk"
+    },
+    {
+      "name": "worse.apk",
+      "size": 5,
+      "browser_download_url": "javascript:window.pwned=1"
+    },
+    {
+      "name": "CrowbarCruiser-1.0.apk",
+      "size": 2000000,
+      "digest": "sha256:<b>nope</b>",
+      "browser_download_url": "https://github.com/sample-owner/sample-repo/releases/download/v1.0/CrowbarCruiser-1.0.apk",
+      "download_count": "<img src=x>"
+    },
+    {
+      "name": "evil.mp4",
+      "size": 5,
+      "browser_download_url": "https://evil.example/x.mp4"
+    },
+    {
+      "name": "<img src=x onerror=window.pwned=1>.mp4",
+      "size": 5000000,
+      "browser_download_url": "https://github.com/sample-owner/sample-repo/releases/download/v1.0/x.mp4"
+    }
+  ]
+}

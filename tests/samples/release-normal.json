@@ -1,0 +1,28 @@
+{
+  "tag_name": "v9.8.7",
+  "draft": false,
+  "prerelease": false,
+  "published_at": "2027-02-03T10:00:00Z",
+  "body": "## Sample notes\r\n- A sample change\r\n- Another one\r\n\r\nSHA-256: 1111111111111111111111111111111111111111111111111111111111111111",
+  "assets": [
+    {
+      "name": "CrowbarCruiser-9.8.7.apk",
+      "size": 116624516,
+      "state": "uploaded",
+      "browser_download_url": "https://github.com/sample-owner/sample-repo/releases/download/v9.8.7/CrowbarCruiser-9.8.7.apk",
+      "download_count": 1234
+    },
+    {
+      "name": "promo-60s.mp4",
+      "size": 41000000,
+      "state": "uploaded",
+      "browser_download_url": "https://github.com/sample-owner/sample-repo/releases/download/v9.8.7/promo-60s.mp4"
+    },
+    {
+      "name": "spoiler-3.mp4",
+      "size": 9400000,
+      "state": "uploaded",
+      "browser_download_url": "https://github.com/sample-owner/sample-repo/releases/download/v9.8.7/spoiler-3.mp4"
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; connect-src https://api.github.com https://*.supabase.co; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#17181A">
+<title>Crowbar Cruiser: a free motorbike combat racer, made with AI</title>
+<meta name="description" content="A free motorbike combat racer for Android. A hobby experiment, made with AI for fun.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Crowbar Cruiser">
+<meta property="og:description" content="A free motorbike combat racer for Android. A hobby experiment, made with AI for fun.">
+<!-- The publishing step swaps __SITE_URL__ for the real address, so chat apps can show the picture. -->
+<meta property="og:url" content="__SITE_URL__/">
+<meta property="og:image" content="__SITE_URL__/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="config.js" defer></script>
+<script src="releases.js" defer></script>
+<script src="backend.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#download">Skip to the download</a>
+
+<header class="hero">
+  <h1 class="wordmark"><span class="w1">Crowbar</span> <span class="w2">Cruiser</span></h1>
+  <!-- SWAP IN a better hero still here: img/hero.webp (1600 wide) and img/hero-900.webp. -->
+  <picture class="hero-shot">
+    <source media="(max-width: 700px)" srcset="img/hero-900.webp">
+    <img src="img/hero.webp" width="1600" height="612" alt="A crash in Red Rock Canyon: the rider flies over a silver car while the bike throws sparks.">
+  </picture>
+</header>
+
+<main>
+  <section class="lead wrap" id="download" aria-label="Download">
+    <p class="big">A free motorbike combat racer for Android. Race five roads, or fight your way down them.</p>
+
+    <p class="made" id="made"><strong>A hobby experiment, made with AI for fun: the code, 3D models, music, pictures and sounds.</strong> <span>Not made with AI: Adam Thomas's guitar on the song Shimmer Drop (remixed with Google Flow Music), the lettering (Big Shoulders fonts, SIL Open Font Licence) and two free Pixabay samples in the skid sounds.</span></p>
+
+    <div class="get" aria-live="polite">
+      <p id="dl-checking">Looking for the newest version…</p>
+      <noscript><p>Turn JavaScript on to see the newest version.</p></noscript>
+      <div id="dl-ready" hidden>
+        <a class="slab" id="dl-button" href="#download">Download the APK</a>
+        <dl class="facts">
+          <div><dt>Version</dt><dd id="dl-version"></dd></div>
+          <div><dt>Released</dt><dd id="dl-date"></dd></div>
+          <div><dt>Size</dt><dd id="dl-size"></dd></div>
+          <div><dt>Downloads</dt><dd id="dl-count"></dd></div>
+        </dl>
+        <details id="dl-sha-box"><summary>File fingerprint (SHA-256)</summary><p class="sha" id="dl-sha"></p></details>
+        <p><a href="#install">How to install it</a></p>
+      </div>
+      <div id="dl-soon" hidden>
+        <p class="soon">First version coming soon</p>
+        <p id="dl-error" hidden>The page could not check for a download just now. Try again in a little while, or <a id="dl-releases" href="#download">look at the list of releases</a>.</p>
+      </div>
+    </div>
+
+    <div class="pitch">
+      <p>No adverts, no accounts, and the game asks for no internet access.</p>
+      <p class="needs">Android 8 or newer, 64-bit phone, about 136 MB. Played sideways. Not for iPhone.</p>
+    </div>
+  </section>
+
+  <section class="wrap" id="notes" hidden>
+    <h2 id="notes-title">What's new</h2>
+    <ul id="notes-list" class="notes"></ul>
+  </section>
+
+  <section class="wrap" id="look">
+    <h2>On the road</h2>
+    <!-- The promo for each version is video/promo-<version>.mp4. It only shows when it matches the download. -->
+    <figure id="trailer" hidden>
+      <video id="trailer-video" controls playsinline preload="metadata" width="1280" height="622" aria-label="Crowbar Cruiser trailer"></video>
+    </figure>
+    <!-- SWAP IN better stills here: same file names, or change the src. 1280 wide, webp. -->
+    <div class="shots">
+      <figure class="wide"><img loading="lazy" src="img/pack-fight.webp" width="1280" height="623" alt="Red Rock Canyon: five rivals around the rider, with Roxy about to swing."><figcaption>Red Rock Canyon. Roxy is about to swing. Hit first.</figcaption></figure>
+      <figure><img loading="lazy" src="img/traffic-wreck.webp" width="1280" height="623" alt="A traffic wreck banner: the rider upside down beside a white coach."><figcaption>Misjudge a coach and you will know about it.</figcaption></figure>
+      <figure><img loading="lazy" src="img/back-to-the-bike.webp" width="1280" height="623" alt="The rider standing his bike up at the side of the road while a taxi passes."><figcaption>Come off, and you run back, pick the bike up and get on.</figcaption></figure>
+      <figure><img loading="lazy" src="img/crash-replay.webp" width="1280" height="494" alt="Crash replay on Midnight Outlaw: the rider and the bike sliding apart past shipping containers."><figcaption>Big crashes are replayed.</figcaption></figure>
+      <figure><img loading="lazy" src="img/midnight-crowbar.webp" width="1280" height="623" alt="Midnight Outlaw at 342 km/h with Sledge alongside, arm raised."><figcaption>Midnight Outlaw. Sledge brought a crowbar.</figcaption></figure>
+      <figure><img loading="lazy" src="img/shortcut.webp" width="1280" height="623" alt="A road under concrete arches with the message: shortcut, keep left."><figcaption>Shortcuts, if you see them in time.</figcaption></figure>
+      <figure><img loading="lazy" src="img/sierra-nitro.webp" width="1280" height="623" alt="On nitro at 329 km/h past wooden barricades on Sierra Pine Ridge."><figcaption>Sierra Pine Ridge, on nitro.</figcaption></figure>
+      <figure><img loading="lazy" src="img/garage.webp" width="1280" height="623" alt="The garage with nine bikes along the bottom and the Rust Devil 400 on show."><figcaption>Nine bikes, and plenty to bolt on.</figcaption></figure>
+      <figure><img loading="lazy" src="img/race-choice.webp" width="1280" height="623" alt="The race menu: Underdog, Getaway, Headhunter, Turf War, Ambush and Grudge."><figcaption>Pick the kind of trouble you want.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="wrap" id="videos" hidden>
+    <h2>Videos</h2>
+    <p>Made from this version of the game. Download them, share them.</p>
+    <ul id="videos-list" class="notes"></ul>
+  </section>
+
+  <section class="wrap" id="game">
+    <h2>What's in it</h2>
+    <div class="split">
+      <div class="sign">
+        <h3>Five roads</h3>
+        <ol>
+          <li>Sunset Highway</li>
+          <li>Red Rock Canyon</li>
+          <li>Sierra Pine Ridge</li>
+          <li>Metro Rain City</li>
+          <li>Midnight Outlaw</li>
+        </ol>
+      </div>
+      <dl class="has">
+        <div><dt>Racing or combat</dt><dd>Ride clean, or punch, kick and swing your way past. Each has its own career.</dd></div>
+        <div><dt>Lots of ways to race</dt><dd>Knockout, Grudge, Getaway, Courier, Mountain Duel, Ambush and more.</dd></div>
+        <div><dt>A garage</dt><dd>Nine bikes, paint, upgrades, and armour and weapons that show on the bike.</dd></div>
+        <div><dt>Rivals who remember you</dt><dd>Knock one down and next time they ride angrier.</dd></div>
+        <div><dt>The law</dt><dd>Police bikes, roadblocks and a helicopter come after you. Get busted and you pay bail.</dd></div>
+        <div><dt>On the side</dt><dd>A daily run, a practice ride, a free ride with no race, and custom rules you can send to a mate as a code.</dd></div>
+        <div><dt>Your thumbs</dt><dd>Steer with buttons, tilt or drag, and move the buttons where you want them. Miles or kilometres, pounds, dollars or euros.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="wrap" id="about">
+    <h2>What this is</h2>
+    <p>I wanted to see what would come out, and carried on because it was fun. It is free and there is nothing to sell.</p>
+    <p>The ideas are inspired by a handful of games I enjoy. It is not meant to be a copy of anyone's work.</p>
+    <p>If something here looks too close to something of yours, tell me with the <a href="#say">feedback form</a>.</p>
+  </section>
+
+  <section class="wrap" id="know">
+    <h2>Good to know</h2>
+    <p>This is the first version anyone else gets to play. These are known, and being worked on:</p>
+    <ul class="notes">
+      <li>The difficulty and the money are not tuned yet. Some races are too easy, and repairs can cost more than the prize. A few races, Getaway most of all, can be won without touching anything.</li>
+      <li>Loading a save file replaces the career you have, and does not ask first.</li>
+      <li>With miles picked, short distances still show in metres.</li>
+      <li>Up close, the gloves and a few car noses are rough.</li>
+      <li>The police helicopter makes no sound yet.</li>
+      <li>Older phones can slow down when they get hot.</li>
+    </ul>
+    <p><b>Tested on:</b> <span id="tested">a Samsung Galaxy S9 (Android 10) and a Samsung Galaxy S23</span>. If yours does something odd, tell me the phone model.</p>
+    <p><b>What it can do on your phone:</b> buzz it. That is the only permission it asks for. Your save stays on the phone unless you choose to export it.</p>
+  </section>
+
+  <section class="wrap" id="install">
+    <h2>How to install</h2>
+    <p>The game is not in the Play Store, so your phone will warn you. That is it doing its job: the store has not checked this file for you. Only get it from this page.</p>
+    <ol class="steps">
+      <li>Tap <b>Download the APK</b>. If the browser says this kind of file can be harmful, choose to download it anyway.</li>
+      <li>Open the file, from the notification or from Downloads in your Files app.</li>
+      <li>The phone says it may not install unknown apps from here. Tap <b>Settings</b>, switch on <b>Allow from this source</b>, then go back.</li>
+      <li>Tap <b>Install</b>. If Play Protect says it does not know the developer, tap <b>More details</b>, then <b>Install anyway</b>.</li>
+    </ol>
+    <p>The words differ a little between phones. Newer Samsung phones may block it with <b>Auto Blocker</b> (Settings, then Security and privacy): switch it off to install, and back on afterwards.</p>
+    <p class="keep"><b>Updates:</b> the game does not update itself. Come back here, download the new one and install it over the top. Your save stays. Do not uninstall first, because that deletes the save.</p>
+    <p class="keep"><b>Played it when it was called Redline Riot?</b> This installs beside the old one. To bring your save across: in the old game open settings, SAVE &amp; SHARE, SAVE TO FILE. Your phone then asks where to share it: save it to your files, or send it to yourself. In this one open settings, SAVE &amp; SHARE, LOAD FILE and pick it. Check your money is right, then remove the old game.</p>
+  </section>
+
+  <section class="wrap" id="say">
+    <h2>Tell me</h2>
+    <p id="fb-closed" class="closed">Feedback opens with the first release.</p>
+    <form id="fb-form" hidden novalidate>
+      <fieldset class="kinds">
+        <legend>What is it?</legend>
+        <label><input type="radio" name="kind" value="broke" checked><span>Something broke</span></label>
+        <label><input type="radio" name="kind" value="idea"><span>I'd like</span></label>
+        <label><input type="radio" name="kind" value="saying"><span>Just saying</span></label>
+      </fieldset>
+      <label for="fb-message">Your message</label>
+      <textarea id="fb-message" rows="5" minlength="3" maxlength="1500" required></textarea>
+      <div class="fields">
+        <p><label for="fb-name">Name (if you like)</label><input id="fb-name" maxlength="40" autocomplete="nickname"></p>
+        <p><label for="fb-phone">Phone model (if you like)</label><input id="fb-phone" maxlength="60" autocomplete="off"></p>
+        <p><label for="fb-version">Game version</label><input id="fb-version" maxlength="20" autocomplete="off"></p>
+      </div>
+      <p class="trap" aria-hidden="true"><label for="fb-website">Leave this empty</label><input id="fb-website" name="website" tabindex="-1" autocomplete="off"></p>
+      <p class="hint">No email or personal details, please.</p>
+      <button class="btn go" id="fb-send" type="submit">Send it</button>
+      <p class="status" id="fb-status" role="status"></p>
+    </form>
+  </section>
+
+  <section class="wrap" id="next">
+    <h2>What next?</h2>
+    <p>Vote for what you want to see. One vote on each idea.</p>
+    <p id="vote-closed" class="closed">Voting opens with the first release.</p>
+    <ul id="ideas" class="ideas"></ul>
+    <p class="status" id="vote-status" role="status"></p>
+
+    <h2>You asked, we did</h2>
+    <p id="done-none" class="closed">Nothing yet. Ask for something and it could be the first.</p>
+    <ul id="done" class="done"></ul>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>No trackers, adverts or cookies. The page asks GitHub for the newest version. It counts visits: once a day for each browser, with no record of who. If you vote, your browser keeps a random number so it counts once. Feedback and votes are stored with a scrambled form of your connection's address, used for up to 30 days to stop spam.</p>
+  <p id="visits" hidden>Visits so far: <span id="visits-count"></span></p>
+  <p>Pictures are from the game. Fonts: Big Shoulders (<a href="fonts/OFL-BigShoulders.txt">licence</a>) and Big Shoulders Stencil (<a href="fonts/OFL-BigShouldersStencil.txt">licence</a>). Skid sound samples from Pixabay: "Rubber Tire Screech 7" by floraphonic and "Wet Squelch Impact" by Universfield. Guitar on Shimmer Drop: Adam Thomas. The game also contains Kotlin (JetBrains) and AndroidX (Google) code, <a href="licences/Apache-2.0.txt">Apache Licence 2.0</a>.</p>
+</footer>
+</body>
+</html>
