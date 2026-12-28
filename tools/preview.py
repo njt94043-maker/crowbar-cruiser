@@ -27,7 +27,9 @@ def swap(name, old, new):
     if s.count(old) != 1: sys.exit(f'{name} has changed: preview.py needs "{old}" once')
     open(p, 'w', encoding='utf8').write(s.replace(old, new))
 swap('index.html', "connect-src https://api.github.com", "connect-src 'self' https://api.github.com")
-swap('config.js', "repo: ''", "repo: 'preview/preview'")
+named = re.findall(r"repo: '[^']*'", open(os.path.join(out, 'config.js'), encoding='utf8').read())
+if len(named) != 1: sys.exit('config.js has changed: preview.py needs one repo line')
+swap('config.js', named[0], "repo: 'preview/preview'")      # whichever repository it names, the preview reads its own files
 swap('releases.js', "('https://github.com/' + repo + '/releases/download/')", "('rel/')")
 swap('releases.js', "'https://api.github.com/repos/' + repo + '/releases/latest'", "'rel/latest.json'")
 swap('releases.js', 'var FRESH_MS = 10 * 60 * 1000;', 'var FRESH_MS = 0;')
